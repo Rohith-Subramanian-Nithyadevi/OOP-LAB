@@ -22,7 +22,7 @@ class Student extends UniversityMember {
         this.major = major;
         this.semester = semester;
     }
-    S
+    
     void displayRole() {
         System.out.println("Role: Student");
     }
